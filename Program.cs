@@ -2,15 +2,15 @@
 
 Console.WriteLine("Hello, World!");
 
-Employee emp1 = new Employee(101, "Rahul", 50000);
+//Employee emp1 = new Employee(101, "Rahul", 50000);
 
-Employee emp2 = new Employee(102, "Amit", 60000);
+//Employee emp2 = new Employee(102, "Amit", 60000);
 
 //emp1.Display();
 //emp2.Display();
 
-emp1.Name = "Vishu";
-emp1.UpdateSalary(500000);
+//emp1.Name = "Vishu";
+//emp1.UpdateSalary(500000);
 //emp1.Display();
 
 //Console.WriteLine($"Bonus: {emp1.CalculateBonus(10)}");
@@ -36,11 +36,28 @@ b2.Withdraw(100m);
 
 //-----------------Inheritance(base keyword) --------------------
 
-Developer dev = new Developer(101, "Vishu", 50000, "C#", "IT");
+//Developer dev = new Developer(101, "Vishu", 50000, "C#", "IT");
 
 //dev.Display();
 
 //Console.WriteLine(dev.ProgrammingLanguage);
 
 //-----------------Virtual , Override , new --------------------
+
+//dev.Display();
+
+
+
+//--------------- Abstract Class --------------------
+
+
+Employee dev = new Developer(101, "Vishu", 50000m, "C#","IT");
+
+Employee mgr = new Manager(102, "Rahul", 60000m, "IT","Hogwarts");
+
 dev.Display();
+
+Console.WriteLine("----------------");
+
+mgr.Display();
+

@@ -16,6 +16,10 @@
         Console.WriteLine($"Programming Language: {this.ProgrammingLanguage}");
     }
 
+    public override decimal CalculateBonus()
+    {
+        return Salary * 0.05m;
+    }
 }
 
 

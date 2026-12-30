@@ -1,4 +1,4 @@
-﻿public class Employee
+﻿public abstract class Employee
 {
     private decimal _salary;
 
@@ -50,10 +50,8 @@
         TotalEmployees++;
     }
 
-    public decimal CalculateBonus(decimal percentage)
-    {
-        return Salary * percentage / 100;
-    }
+    public abstract decimal CalculateBonus();
+   
 
     public virtual void Display()
     {

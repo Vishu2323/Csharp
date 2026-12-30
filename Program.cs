@@ -55,9 +55,25 @@ Employee dev = new Developer(101, "Vishu", 50000m, "C#","IT");
 
 Employee mgr = new Manager(102, "Rahul", 60000m, "IT","Hogwarts");
 
-dev.Display();
+//dev.Display();
 
-Console.WriteLine("----------------");
+//Console.WriteLine("----------------");
+//mgr.Display();
 
-mgr.Display();
+//--------------- Interface --------------------
+IReportGenerator pdfreport = new PdfReport();
+IReportGenerator excelreport = new ExcelReport();
 
+//pdfreport.GenerateReport("pdf");
+//excelreport.GenerateReport("xlsx");
+
+
+// With DI --> Constructor Injection.
+ReportService service1 = new ReportService(new PdfReport());
+
+service1.GenerateReport("Purchase Dashboard");
+
+
+ReportService service2 = new ReportService(new ExcelReport());
+
+service2.GenerateReport("Daily Tracking");
